@@ -15,3 +15,5 @@ Actualizado: 13-nov-2026. Contexto: `%USERPROFILE%\agencia-carlos\AGENTS.md`.
 
 ## Archivos de referencia
 `AUDITORIA-ANIMACIONES.md`. Prompts en `agencia-carlos\claude\`: `prompt_app_natacion.md`, `prompt_correcciones_natacion.md`, `prompt_agarres.md` y `prompt_activacion_ligas.md`.
+
+- 9-dic (seguridad 71): .gitignore ampliado. Informe: Paginas_webs/docs/seguridad.md.
